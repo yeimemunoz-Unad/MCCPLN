@@ -21,4 +21,4 @@ Esta introducción es para el desarrollo de la fase final del curso de métodos 
 ## Limitaciones del modelo.
 
 ## Enlaces
- Modelos: 
+ Modelos: https://github.com/yeimemunoz-Unad/MCCPLN/blob/main/An%C3%A1lisis%20exploratorio.ipynb
