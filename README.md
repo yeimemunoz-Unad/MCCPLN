@@ -4,6 +4,8 @@ Este es un repositorio de archivos.
 
 ## Introducción
 
+Esta introducción es para el desarrollo de la fase final del curso de métodos cuantitativos y cualitativos para los negocios.
+
 ## Problemática
 
 ## Objetivos y KPIS
@@ -19,3 +21,4 @@ Este es un repositorio de archivos.
 ## Limitaciones del modelo.
 
 ## Enlaces
+ Modelos: 
